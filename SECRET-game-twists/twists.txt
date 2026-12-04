@@ -28,6 +28,9 @@ each guess has coloring of previous guess
 DEUCE
 two answers simultaneously with same guesses
 
+EXILE
+choose a few letters; the answer and all valid guesses must not have any of those letters
+
 FIRST*
 April Fools Day on odd years
 first guess is correct
